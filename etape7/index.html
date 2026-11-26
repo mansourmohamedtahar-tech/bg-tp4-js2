@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="style.css">
+<title>Gestion des personnes</title>
+</head>
+<body>
+    <div id="table_container">
+
+        <div id="form_container">
+            <div class="form_group">
+                <label class="form_label">Nom:</label>
+                <input type="text" id="form_nom" class="form_field"/>
+            </div>
+            <div class="form_group">
+                <label class="form_label">Prenom:</label>
+                <input type="text" id="form_prenom" class="form_field"/>
+            </div>
+            <div class="form_group">
+                <label class="form_label">Points:</label>
+                <input type="number" id="form_points" class="form_field"/>
+            </div>
+
+            
+
+            <!-- FONCTIONNALITÉ 3 : champ de recherche -->
+            <div class="form_group">
+                <label class="form_label">Rechercher :</label>
+                <input type="text" id="form_search" class="form_field"
+                       oninput="filtrerLignes()" placeholder="Nom, prénom..."/>
+            </div>
+
+            <button class="btn-add" onclick="doNewData()">
+                Ajouter
+            </button>
+        </div>
+
+        <table id="table" border="1">
+            <thead>
+                <tr>
+                    <th>N</th>
+                    <!-- FONCTIONNALITÉ 2 : en-têtes triables -->
+                    <th class="sortable" onclick="trierTable('nom', this)">Nom</th>
+                    <th class="sortable" onclick="trierTable('prenom', this)">Prenom</th>
+                    <th class="sortable" onclick="trierTable('points', this)">Points</th>
+                    <!-- FONCTIONNALITÉ 1 : case tout sélectionner -->
+                    <th>
+                        <input type="checkbox" id="check_all" onchange="toggleAll(this)"/>
+                    </th>
+                </tr>
+            </thead>
+            <!-- les lignes seront ajoutées ici par le JS -->
+        </table>
+
+        <div id="container_summary">
+            <p id="p1">0 ligne(s)</p>
+            <p id="p2"></p>
+            <p id="p3">Totale point(s)= 0</p>
+        </div>
+
+        <div id="container_btn">
+            <button class="btn_consol" onclick="ConsoleTableau()">Console Tableau</button>
+            <button class="btn-del" onclick="deleteRow()">Supprimer</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
