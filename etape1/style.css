@@ -1,0 +1,16 @@
+table{
+  width: 65%;
+}
+
+#table_container{
+  display: flex;
+  justify-content: center;
+}
+
+th{
+  background-color: #0785b9;
+}
+
+td{
+  border-style: none;
+}

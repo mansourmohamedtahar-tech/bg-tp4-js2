@@ -1,0 +1,31 @@
+table{
+  width: 65%;
+}
+
+#table_container{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+align-items: flex-start;
+}
+
+th{
+  background-color: #0785b9;
+}
+
+td{
+  border-style:none;
+}
+
+#btn{
+margin: 5px 0 0 0 auto
+}
+
+
+div{
+display:flex;
+flex-direction: row;
+gap: 5px;
+}
+
+
